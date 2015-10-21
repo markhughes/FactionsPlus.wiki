@@ -20,3 +20,5 @@ Yes! We support the most recent version of FactionsUUID and Factions 2.x.
 FactionsPlus is free for servers that have less than 30 players and will forever be free if you don't charge your players. 
 
 _However_, if you have 30 or more players and charge your players (at all, for example - donations or pay to win) then you are required to purchase the premium plugin for USD$10. However, if you have 30 or more players and don't charge your players then you are free to continue using the plugin! 
+
+For more information please read the [[License]] article. 
