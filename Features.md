@@ -17,6 +17,9 @@ Faction-based jails, perfect for role playing servers.
 
 Can be configured to ensure maximum security when using the jails command to avoid exploitation. 
 
+## Integrations
+FactionsPlus integrates easily and automatically with other plugins - all you have to do is enable the specifics in the configuration file!
+
 <!--
 ...
 
