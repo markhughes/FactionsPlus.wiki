@@ -17,5 +17,5 @@
 
   **factionsplus.disguseanywhere**: allows using disguise plugins anywhere
 
-  **factionsplus.cannonsanywhere**: allows using disguise plugins anywhere
+  **factionsplus.cannonsanywhere**: allows using cannons plugins anywhere
   
